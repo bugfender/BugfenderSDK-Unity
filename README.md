@@ -82,7 +82,7 @@ This package imports the native Bugfender SDKs for iOS and Android using Swift P
 
 By default, the latest compatible versions are used. If you would like to tweak that, you can fork this project and edit these files:
 
-* For iOS: `Editor/IOSProjectBuildCustomizer.cs` (SPM `3.0.1`+)
+* For iOS: `Editor/IOSProjectBuildCustomizer.cs` (SPM `3.1.1` up to the next major version, requires iOS 15+)
 * For Android: `Runtime/Plugins/Android/Bugfender.androidlib/build.gradle` (`com.bugfender.sdk:android:4.+` and `android-okhttp:4.+`)
 
 ## Changelog

@@ -79,7 +79,7 @@ Expected result:
 6. Confirm instrumented requests include `X-Bugfender-Request-ID` (and `X-Bugfender-Session-ID` when a session id is available).
 7. Optional: enable body capture / error-body capture and verify bodies appear only as configured.
 8. Optional: set an allowlist/denylist and rate limit and verify filtering.
-9. On device builds, confirm Gradle resolves `com.bugfender.sdk:android:4.+` and `android-okhttp:4.+`, and iOS SPM resolves BugfenderSDK-iOS `3.0.1`+.
+9. On device builds, confirm Gradle resolves `com.bugfender.sdk:android:4.+` and `android-okhttp:4.+`, and Swift Package Manager resolves BugfenderSDK-iOS from `3.1.1` up to the next major version.
 
 ## What to capture on failure
 
